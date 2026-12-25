@@ -1,0 +1,21 @@
+﻿# Build output
+*.exe
+*.o
+*.obj
+*.class
+*.pyc
+__pycache__/
+out/
+bin/
+build/
+# IDE per-user files
+.idea/workspace.xml
+.idea/shelf/
+# Course handouts (instructor material, not ours to publish)
+*Specifications*.pdf
+*SPECS*.pdf
+*Sorting-Algo-Assignments*.pdf
+Documentation-Template.docx
+MCO2 for 1st Term*.docx
+# Compiled program saved with a .c name
+jep.c
